@@ -26,7 +26,12 @@ We use black everywhere and enforce this in the build.
 ## Linters/Code Checkers
 We use the following code checkers:
 - pylint (with --disable=bad-continuation)
+- mypy
 - bandit (with -s B303,B404,B603,B607)
 - flake8 (with --ignore=E501,W503)
-- prospector (see prospector.yml for config used)
-- pycodestyle
+- prospector (see prospector.yml in root of repo for config used). Prospector runs:
+  - pycodestyle
+  - pydocstyle
+  - pep8
+  - pyroma
+  - pep257
