@@ -35,3 +35,7 @@ We use the following code checkers:
   - pep8
   - pyroma
   - pep257
+
+## A musical guide
+[The PEP8 Song](https://www.youtube.com/watch?v=hgI0p1zf31k)
+Brilliantly written and performed by [@lemonsaurus_rex](https://twitter.com/lemonsaurus_rex)
