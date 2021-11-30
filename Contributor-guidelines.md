@@ -98,17 +98,17 @@ We use the following code checkers:
     do_other_loop_stuff()
     ``` 
     - Rather than: 
-        ```for foo in bar: 
-               if foo == valid:
-                   do_other_loop_stuff() 
-        ```
+    ```for foo in bar: 
+           if foo == valid:
+              do_other_loop_stuff() 
+    ```
 - Use named tuples if you're returning a bunch of values from a function: 
     ```from collections import namedtuple 
     MyResult = namedtuple("MyResult", "status, value, message, query") 
     def my_func(): 
         return MyResult(200, 1.589895, "Nice result", "select x from foo")
     ```
-- You can treat the named tuple like a tuple but also address the members by names 
+    - You can treat the named tuple like a tuple but also address the members by names 
     ```print(result.value)```
 
 ### A musical guide 
