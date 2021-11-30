@@ -33,7 +33,7 @@ To contribute you will need to fork the MSTICPy repo, create a branch for your c
  
 
 ## Where to get help 
-The MSTICPy team I smore than happy to help support your contributions, if you need help you can comment on the Issue you are working on, or email [msticpy@microsoft.com]("mailto:msticpy@microsoft.com")
+The MSTICPy team I smore than happy to help support your contributions, if you need help you can comment on the Issue you are working on, or email [msticpy@microsoft.com](mailto:msticpy@microsoft.com)
  
 # Code Guidelines: 
 
@@ -89,10 +89,11 @@ We use the following code checkers:
     - If you find yourself copying/pasting code blocks, it probably means that you haven’t structured the code properly. Think about refactoring 
 - Beware of deep nestings of branches/loops 
     - Use guard clauses at the start of functions and loops  
-    ```for foo in bar: 
-    if foo == invalid: 
-    continue 
-    do_other_loop_stuff() ``` 
+    ```for foo in bar:
+    if foo == invalid:
+    continue
+    do_other_loop_stuff()
+    ``` 
 Rather than: 
     ```for foo in bar: 
         if foo == valid: 
