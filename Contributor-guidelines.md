@@ -97,11 +97,11 @@ We use the following code checkers:
     continue
     do_other_loop_stuff()
     ``` 
-Rather than: 
-    ```for foo in bar: 
-           if foo == valid:
-               do_other_loop_stuff() 
-    ```
+    - Rather than: 
+        ```for foo in bar: 
+               if foo == valid:
+                   do_other_loop_stuff() 
+        ```
 - Use named tuples if you're returning a bunch of values from a function: 
     ```from collections import namedtuple 
     MyResult = namedtuple("MyResult", "status, value, message, query") 
