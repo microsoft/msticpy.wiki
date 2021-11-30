@@ -43,15 +43,18 @@ We use pytest but most of the existing tests are also Python unittest compatible
 
 ## Type hints 
 Use type annotations for parameters and return values in public methods, properties and functions. 
+
 [Python Type Hints documentation](https://docs.python.org/3/library/typing.html) 
 
 ## Docstrings 
 Our documentation is automatically built for Readthedocs using Sphinx. 
 All public modules, functions, classes and methods should be documented using the numpy documenation standard. 
+
 [numpy docstring guide](https://numpydoc.readthedocs.io/en/latest/format.html) 
 
 ## Code Formatting 
 We use black everywhere and enforce this in the build. 
+
 [Black - The Uncompromising Code Formatter](https://github.com/psf/black) 
 
 ## Linters/Code Checkers 
@@ -96,8 +99,8 @@ We use the following code checkers:
     ``` 
 Rather than: 
     ```for foo in bar: 
-        if foo == valid: 
-            do_other_loop_stuff() 
+           if foo == valid:
+               do_other_loop_stuff() 
     ```
 - Use named tuples if you're returning a bunch of values from a function: 
     ```from collections import namedtuple 
@@ -109,7 +112,7 @@ Rather than:
     ```print(result.value)```
 
 ### A musical guide 
+[The PEP8 Song](https://www.youtube.com/watch?v=hgI0p1zf31k)
 
-[The PEP8 Song](https://www.youtube.com/watch?v=hgI0p1zf31k) 
 Brilliantly written and performed by [@lemonsaurus_rex](https://twitter.com/lemonsaurus_rex) 
 
