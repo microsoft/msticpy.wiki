@@ -4,4 +4,4 @@ You can find the main documentation here [ReadtheDocs](https://msticpy.readthedo
 
 Wiki Contents:
 - [Contribution dev guidelines](./Contributor-guidelines)
-- [January 2022 Hackathon](./Jan22Hackathon)
+- [January 2022 Hackathon](./MSTICPy-January-2022-Hackathon)
