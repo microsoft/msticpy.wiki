@@ -12,6 +12,11 @@ To help community members know where and how to contribute to MSTICPy we are off
 3. For those that can’t make the drop-in sessions we are offering enhanced support for contributors via email at [msticpy@microsoft.com](mailto:msticpy@microsoft.com). Whilst we offer support via this method at all times we are a small team so during January we are going to be upping our focus on this to ensure we get back to be as quickly as possible.
 4. For those community members that make a special contribution we are going to be offering some exclusive prizes as a way to say thanks!
 
+## Ready to get Involved?
+If you are ready to jump in and get involved with the hackathon then head over to our [Contributor Guidance](https://github.com/microsoft/msticpy/wiki/Contributor-guidelines) to get an overview of what makes a great contribution.
+Then head over to the [Issues](https://github.com/microsoft/msticpy/issues) page to either find an area to work on, or add a new idea that you have.
+
+
 ## Drop in Session Schedule
 Date| Time| Link
 ---|---|---
