@@ -1,6 +1,7 @@
-Welcome to the msticpy wiki!
+Welcome to the MSTICPy Wiki!
 
-Main documentation is here [ReadtheDocs](https://msticpy.readthedocs.io)
+You can find the main documentation here [ReadtheDocs](https://msticpy.readthedocs.io)
 
-Contents (not much so far)
+Wiki Contents:
 - [Contribution dev guidelines](./Contributor-guidelines)
+- [January 2022 Hackathon](./Jan22Hackathon)
