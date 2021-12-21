@@ -26,3 +26,5 @@ Friday Jan 21st | 09:00 Pacific (12:00 Eastern, 17:00 GMT)  | [Click Here to Joi
 Friday Jan 28th | 09:00 Pacific (12:00 Eastern, 17:00 GMT) | [Click Here to Join](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NGQzYWE3ODItYzIxOC00ZWE0LWJlODMtMWQxNDhlZDVhNTU4%40thread.v2/0?context=%7b%22Tid%22%3a%2272f988bf-86f1-41af-91ab-2d7cd011db47%22%2c%22Oid%22%3a%22efc03ed6-ea84-41d4-96b2-cb3a7f26f41f%22%7d)
 
 
+## Discord Channel
+The Open Threat Research (OTR) project is also kindly hosting a dedicated channel for the hackathon where people can come, connect and chat outside the dedicated drop in sessions. Simply [join the OTR community](https://t.co/i7H5jny3Ta) and look for the #mstic-hackathon channel
