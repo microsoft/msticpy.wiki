@@ -33,7 +33,7 @@ To contribute you will need to fork the MSTICPy repo, create a branch for your c
  
 
 ## Where to get help 
-The MSTICPy team I smore than happy to help support your contributions, if you need help you can comment on the Issue you are working on, or email [msticpy@microsoft.com](mailto:msticpy@microsoft.com)
+The MSTICPy team is more than happy to help support your contributions, if you need help you can comment on the Issue you are working on, or email [msticpy@microsoft.com](mailto:msticpy@microsoft.com)
  
 # Code Guidelines: 
 
