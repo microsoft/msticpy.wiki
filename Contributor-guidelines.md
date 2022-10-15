@@ -28,7 +28,10 @@ Make it clear what you are contributing, why its important, and how it works. Th
 Ensure your contribution has the highest possible of test coverage. You should aim for a least 80% coverage and ideally reach 100%. If you can’t reach 80% for what ever reason let us know when you raise a PR and we can work with you on this. 
 
 ### Using Git 
-To contribute you will need to fork the MSTICPy repo, create a branch for your contribution, and then raise a Pull Request (PR) to merge the changes back into MSTICPy’s main branch. If you are unfamiliar with Git and GitHub you can find some guidance here: https://docs.github.com/en/get-started/quickstart/set-up-git    
+To contribute you will need to fork the MSTICPy repo, **create a branch** for your contribution, and then raise a Pull Request (PR) to merge the changes back into MSTICPy’s main branch. Please *do not* make changes to `main` of your fork and submit this as a PR.
+You should also consider granting permission on your fork so that we can push changes back to your forked branch. Sometimes, it's quicker for us to make a quick change to fix something than to ask you to make the change. If we cannot push any changes back this is impossible to do.
+
+If you are unfamiliar with Git and GitHub you can find some guidance here: https://docs.github.com/en/get-started/quickstart/set-up-git    
 
  
 
