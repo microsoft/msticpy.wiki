@@ -16,4 +16,4 @@ In other cases you'll get a report of linting errors that you need to fix.
 
 One pre-commit task that should generate an updated requirements-all.txt doesn't seem to do that so you'll need to add any packages from requirements or setup.py to requirements-all.txt.
 
-[Precommit tasks](https://github.com/microsoft/msticpy/blob/v2.2.0/.pre-commit-config.yaml)
+[View current Precommit tasks](https://github.com/microsoft/msticpy/blob/v2.2.0/.pre-commit-config.yaml)
