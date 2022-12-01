@@ -1,4 +1,5 @@
 Avoid a bunch of build-time errors by running pre-commit before commiting.
+
 For more info, see the https://[pre-commit](https://pre-commit.com/).com/ documentation
 
 You need to install pre-commit
