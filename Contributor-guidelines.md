@@ -73,9 +73,12 @@ We use the following code checkers:
   - pyroma 
   - pep257 
 
+## See also
+- [Good coding guidelines](https://github.com/microsoft/msticpy/wiki/Good-coding-guidelines-tips)
+- [VS Code build tasks](https://github.com/microsoft/msticpy/wiki/VSCode-Build-tasks-script)
+- [Using Pre-commit](https://github.com/microsoft/msticpy/wiki/Pre-commit-scripts)
 
-
-### A musical guide 
+## A musical guide 
 [The PEP8 Song](https://www.youtube.com/watch?v=hgI0p1zf31k)
 
 Brilliantly written and performed by [@lemonsaurus_rex](https://twitter.com/lemonsaurus_rex) 
