@@ -7,25 +7,13 @@ Add these to your vscode tasks (Ctrl-Shift-P Configure task)
     // See https://go.microsoft.com/fwlink/?LinkId=733558
     // for the documentation about the tasks.json format
     "version": "2.0.0",
-    "tasks": [
+    "tasks": "tasks": [
         {
             "label": "PyLint",
             "type": "shell",
             "command": "pylint",
             "args": [
                 "--disable=duplicate-code",
-                "msticpy"
-            ]
-        },
-        {
-            "label": "PyLint-useless",
-            "type": "shell",
-            "command": "pylint",
-            "args": [
-                "-j",
-                "4",
-                "--disable=duplicate-code",
-                "--enable=useless-suppression",
                 "msticpy"
             ]
         },
@@ -66,14 +54,11 @@ Add these to your vscode tasks (Ctrl-Shift-P Configure task)
             ]
         },
         {
-            "label": "Prospector",
+            "label": "PyDocstyle",
             "type": "shell",
-            "command": "prospector",
+            "command": "pydocstyle",
             "args": [
-                "--ignore-paths",
-                "tests",
-                "--without-tool",
-                "pylint",
+                "--convention=numpy",
                 "msticpy"
             ]
         },
@@ -85,7 +70,7 @@ Add these to your vscode tasks (Ctrl-Shift-P Configure task)
                 "--max-line-length=90",
                 "--exclude=tests*",
                 "--ignore=E501,W503",
-                "."
+                "msticpy"
             ]
         },
         {
@@ -105,7 +90,9 @@ Add these to your vscode tasks (Ctrl-Shift-P Configure task)
                 "Mypy",
                 "Black",
                 "Bandit",
-                "Prospector",
+                "Flake8",
+                "PyDocstyle",
+                "ISort"
             ],
             "group": {
                 "kind": "build",
