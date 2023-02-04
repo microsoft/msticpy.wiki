@@ -127,6 +127,9 @@ We have a pre-commit configuration in the msticpy repo. This runs the checks
 above (apart from mypy) when you commit.
 See [Pre-Commit Script](https://github.com/microsoft/msticpy/wiki/Pre-commit-scripts) for more details.
 
+## VSCode support
+See this page for task definitions to run [linters/checkers in VSCode](https://github.com/microsoft/msticpy/wiki/VSCode-Build-tasks-script)
+
 ## Create a branch
 Before you submit a PR, create working branch in your fork and put your
 changes in that. It's going to make it easier for you to re-sync the main
