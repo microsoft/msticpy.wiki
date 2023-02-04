@@ -125,16 +125,7 @@ We use the following code checkers:
 ## Pre-Commit
 We have a pre-commit configuration in the msticpy repo. This runs the checks
 above (apart from mypy) when you commit.
-
-To install:
-```bash
-# cd to msticpy repo root folder and activate your virtual/conda environment
-python -m pip install pre-commit
-pre-commit install
-```
-From then on you'll get annoying commit failures if any of the linters finds a failure.
-This is annoying but not nearly so annoying as committing and then seeing these failures
-in the build logs.
+See [Pre-Commit Script](https://github.com/microsoft/msticpy/wiki/Pre-commit-scripts) for more details.
 
 ## Create a branch
 Before you submit a PR, create working branch in your fork and put your
