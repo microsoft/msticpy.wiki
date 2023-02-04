@@ -47,12 +47,65 @@ We use pytest but most of the existing tests are also Python unittest compatible
 ## Type hints 
 Use type annotations for parameters and return values in public methods, properties and functions. 
 
+```python
+from typing import Any, Dict, Optional, Union
+
+...
+
+def build_process_tree(
+    procs: pd.DataFrame,
+    schema: Union[ProcSchema, Dict[str, Any]] = None,
+    show_summary: bool = False,
+    debug: bool = False,
+    **kwargs,
+) -> pd.DataFrame:
+    """
+    Build process trees from the process events.
+```
+
 [Python Type Hints documentation](https://docs.python.org/3/library/typing.html) 
 
 ## Docstrings 
 Our documentation is automatically built for Readthedocs using Sphinx. 
 All public modules, functions, classes and methods should be documented using the numpy documenation standard. 
 
+```python
+def build_process_tree(
+    procs: pd.DataFrame,
+    schema: Union[ProcSchema, Dict[str, Any]] = None,
+    show_summary: bool = False,
+    debug: bool = False,
+    **kwargs,
+) -> pd.DataFrame:
+    """
+    Build process trees from the process events.
+
+    Parameters
+    ----------
+    procs : pd.DataFrame
+        Process events (Windows 4688 or Linux Auditd)
+    schema : Union[ProcSchema, Dict[str, Any]], optional
+        The column schema to use, by default None.
+        If supplied as a dict it must include definitions for the
+        required fields in the ProcSchema class
+        If None, then the schema is inferred
+    show_summary : bool
+        Shows summary of the built tree, default is False.
+    debug : bool
+        If True produces extra debugging output,
+        by default False
+
+    Returns
+    -------
+    pd.DataFrame
+        Process tree dataframe.
+
+    See Also
+    --------
+    ProcSchema
+
+    """
+```
 [numpy docstring guide](https://numpydoc.readthedocs.io/en/latest/format.html) 
 
 ## Code Formatting 
@@ -62,16 +115,31 @@ We use black everywhere and enforce this in the build.
 
 ## Linters/Code Checkers 
 We use the following code checkers: 
-- pylint (with --disable=bad-continuation) 
-- mypy 
-- bandit (with -s B303,B404,B603,B607) 
-- flake8 (with --ignore=E501,W503) 
-- prospector (see prospector.yml in root of repo for config used). Prospector runs: 
-  - pycodestyle 
-  - pydocstyle 
-  - pep8 
-  - pyroma 
-  - pep257 
+- pylint: `pylint msticpy`
+- mypy: `mypy msticpy`
+- bandit: `bandit -r -lll -s B303,B404,B603,B607 msticpy`
+- flake8: `flake8 --max-line-length=90 --ignore=E501,W503 --exclude tests`
+- pydocstyle: `pydocstyle --convention=numpy msticpy`
+- isort: `isort --profile black msticpy`
+
+## Pre-Commit
+We have a pre-commit configuration in the msticpy repo. This runs the checks
+above (apart from mypy) when you commit.
+
+To install:
+```bash
+# cd to msticpy repo root folder and activate your virtual/conda environment
+python -m pip install pre-commit
+pre-commit install
+```
+From then on you'll get annoying commit failures if any of the linters finds a failure.
+This is annoying but not nearly so annoying as committing and then seeing these failures
+in the build logs.
+
+## Create a branch
+Before you submit a PR, create working branch in your fork and put your
+changes in that. It's going to make it easier for you to re-sync the main
+branch if this gets updated while you are working on your changes.
 
 ## See also
 - [Good coding guidelines](https://github.com/microsoft/msticpy/wiki/Good-coding-guidelines-tips)
