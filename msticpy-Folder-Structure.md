@@ -77,7 +77,7 @@
   </tr>
   <tr>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;\......</td>
-    <td>analysis</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/analysis">analysis</a></td>
     <td></td>
     <td>Analysis modules sub-package</td>
   </tr>
