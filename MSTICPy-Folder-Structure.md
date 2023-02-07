@@ -22,7 +22,7 @@
     <td>Conda package requirements</td>
   </tr>
   <tr>
-    <td>docs</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/docs" >docs</a></td>
     <td></td>
     <td></td>
     <td>Documentation root</td>
@@ -83,73 +83,73 @@
   </tr>
   <tr>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;\......</td>
-    <td>auth</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/auth" >auth</a></td>
     <td></td>
     <td>Authentication and secrets management</td>
   </tr>
   <tr>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;\......</td>
-    <td>common</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/common" >common</a></td>
     <td></td>
     <td>Common modules sub-package</td>
   </tr>
   <tr>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;\......</td>
-    <td>context</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/context" >context</a></td>
     <td></td>
     <td>Data enrichment modules sub-package</td>
   </tr>
   <tr>
     <td></td>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;\......</td>
-    <td>azure</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/context/azure" >azure</a></td>
     <td>Azure and MS Sentinel modules</td>
   </tr>
   <tr>
     <td></td>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;\......</td>
-    <td>contextproviders</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/context/contextproviders" >contextproviders</a></td>
     <td>Drivers for non-TI context providers</td>
   </tr>
   <tr>
     <td></td>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;\......</td>
-    <td>tiproviders</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/context/tiproviders" >tiproviders</a></td>
     <td>Drivers for non-TI context providers</td>
   </tr>
   <tr>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;\......</td>
-    <td>data</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/data" >data</a></td>
     <td></td>
     <td>Data acquisition modules and queries sub-package</td>
   </tr>
   <tr>
     <td></td>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;\......</td>
-    <td>core</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/data/core" >core</a></td>
     <td>Core data provider modules</td>
   </tr>
   <tr>
     <td></td>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;\......</td>
-    <td>drivers</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/data/drivers" >drivers</a></td>
     <td>Source-specific drivers</td>
   </tr>
   <tr>
     <td></td>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;\......</td>
-    <td>queries</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/data/queries" >queries</a></td>
     <td>Yaml query definitions</td>
   </tr>
   <tr>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;\......</td>
-    <td>datamodel</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/datamodel" >datamodel</a></td>
     <td></td>
     <td>Entity and SOC object definitions</td>
   </tr>
   <tr>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;\......</td>
-    <td>init</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/init" >init</a></td>
     <td></td>
     <td>Notebook initialization and Pivot code</td>
   </tr>
@@ -161,13 +161,13 @@
   </tr>
   <tr>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;\......</td>
-    <td>nbwidgets</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/nbwidgets" >nbwidgets</a></td>
     <td></td>
     <td>Notebook composite widgets</td>
   </tr>
   <tr>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;\......</td>
-    <td>resources</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/resources" >resources</a></td>
     <td></td>
     <td>Package resources - incl pivot definitions</td>
   </tr>
@@ -179,13 +179,13 @@
   </tr>
   <tr>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;\......</td>
-    <td>transform</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/transform" >transform</a></td>
     <td></td>
     <td>Data transform, decoding</td>
   </tr>
   <tr>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;\......</td>
-    <td>vis</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/vis" >vis</a></td>
     <td></td>
     <td>Visualization modules sub-package</td>
   </tr>
@@ -196,7 +196,7 @@
     <td>Pre-commit scripts</td>
   </tr>
   <tr>
-    <td>tests</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/tests" >tests</a></td>
     <td></td>
     <td></td>
     <td>Test modules</td>
@@ -214,7 +214,7 @@
     <td>Test data</td>
   </tr>
   <tr>
-    <td>tools</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/tools" >tools</a></td>
     <td></td>
     <td></td>
     <td>Supplementary python and other tools</td>
