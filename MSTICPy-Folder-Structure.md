@@ -190,7 +190,7 @@
     <td>Visualization modules sub-package</td>
   </tr>
   <tr>
-    <td>pre-commit</td>
+    <td><a href="https://github.com/microsoft/msticpy/tree/main/msticpy/pre-commit" >pre-commit</a></td>
     <td></td>
     <td></td>
     <td>Pre-commit scripts</td>
