@@ -7,7 +7,7 @@ Add these to your vscode tasks (Ctrl-Shift-P Configure task)
     // See https://go.microsoft.com/fwlink/?LinkId=733558
     // for the documentation about the tasks.json format
     "version": "2.0.0",
-    "tasks": "tasks": [
+    "tasks": [
         {
             "label": "PyLint",
             "type": "shell",
