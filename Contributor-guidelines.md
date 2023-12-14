@@ -127,6 +127,16 @@ We have a pre-commit configuration in the msticpy repo. This runs the checks
 above (apart from mypy) when you commit.
 See [Pre-Commit Script](https://github.com/microsoft/msticpy/wiki/Pre-commit-scripts) for more details.
 
+**Note** - using pre-commit in an Anaconda environment you may see SSL errors when pre-commit is
+trying to build the python environment to run checks in. There's a simple fix: in the conda
+environment that you are running pre-commit from copy the DLLs `libcrypto-1_1-x64.dll` and `libssl-1_1-x64.dll`<br>
+from `{path_to_conda}/envs/{your_env_name}/Library/bin`<br>
+to `{path_to_conda}/envs/{your_env_name}/DLLs`
+
+You may need to re-activate the anaconda environment.
+See this [Stackoverflow article](https://stackoverflow.com/questions/51892938/ssl-error-while-installing-any-package-from-conda-prompt)
+for more details.
+
 ## VSCode support
 See this page for task definitions to run [linters/checkers in VSCode](https://github.com/microsoft/msticpy/wiki/VSCode-Build-tasks-script)
 
